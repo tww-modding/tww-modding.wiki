@@ -1,7 +1,7 @@
 * [Home](home.md)
 * [Overview](overview.md)
     * Tools
-        * Total War Warhammer Assembly Kit
+        * Assembly Kit
         * Pack File Manager
 * How To Guides
 * Table Documentation
