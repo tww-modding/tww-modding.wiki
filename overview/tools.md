@@ -1,10 +1,3 @@
-So you like Total War Warhammer ey? Its pretty good, I agree.
-
-But what if it could be better?
-
-That's where mods come in.
-
-# What you'll need
 ## Total War Warhammer Assembly Kit
 This is a piece of software supplied by Creative Assembly. You can get it through Steam (in Library, under Tools).
 
@@ -25,6 +18,3 @@ Map editing tool.
 The Pack File Manager is a community created tool that has been around for a long time. It supports Total War Warhammer, being the latest game in a long line of games to use the pack file format for data.
 
 You can download this from the TWCenter forums. The current maintainer hangs around there.
-
-# What you can do
-Just about anything.
